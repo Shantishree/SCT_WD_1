@@ -39,13 +39,17 @@ A loading spinner is also implemented to simulate a loading screen before the we
 ---
 
 ## Project Structure
+
+```
 SCT_WD_1
 │
 ├── index.html
-├── screenshot1.png
-├── screenshot2.png
+├── Screenshot1.png
+├── Screenshot2.png
+├── Screenshot3.png
+├── Screenshot4.png
 └── README.md
-
+```
 
 ---
 
